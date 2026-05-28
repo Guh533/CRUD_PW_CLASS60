@@ -6,7 +6,7 @@ let botaoBuscar = document.getElementById("btnBuscar");
 
 let nomes = [];
 
-// Eventos de navegação para tela cadastro
+// Eventos de navegação para tela cadastro 
 btnCadastro.addEventListener("click", function () {
     mostrarTela("cadastro");
 });
